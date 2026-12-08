@@ -81,8 +81,108 @@
   </div>
 </section>
 
-<section class="panel court-panel" data-scroll="cover" aria-labelledby="court-title">
+<section class="panel stats-panel" data-scroll="cover" aria-label="Rimbook at a glance">
+  <ul class="stat-strip">
+    <li class="stat count-up">
+      <span class="stat-value" aria-hidden="true"><span class="digit"><span class="reel" style="--to:6;--dur:1.2s">0
+1
+2
+3
+4
+5
+6</span></span></span>
+      <span class="visually-hidden">6</span>
+      <span class="stat-label">rule presets</span>
+    </li>
+    <li class="stat count-up">
+      <span class="stat-value" aria-hidden="true"><span class="digit"><span class="reel" style="--to:10;--dur:1.5s">0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0</span></span></span>
+      <span class="visually-hidden">0</span>
+      <span class="stat-label">accounts needed</span>
+    </li>
+    <li class="stat count-up">
+      <span class="stat-value" aria-hidden="true"><span class="digit"><span class="reel" style="--to:1;--dur:1.2s">0
+1</span></span><span class="digit"><span class="reel" style="--to:10;--dur:1.5s">0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0</span></span><span class="digit"><span class="reel" style="--to:10;--dur:1.9s">0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0</span></span><span class="stat-unit">%</span></span>
+      <span class="visually-hidden">100%</span>
+      <span class="stat-label">offline</span>
+    </li>
+    <li class="stat count-up">
+      <span class="stat-value" aria-hidden="true"><span class="digit"><span class="reel" style="--to:10;--dur:1.5s">0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0</span></span></span>
+      <span class="visually-hidden">0</span>
+      <span class="stat-label">data collected</span>
+    </li>
+  </ul>
+</section>
+
+<section class="panel steps-panel" data-scroll="cover" aria-labelledby="steps-title">
   <div class="bg sd" aria-hidden="true"></div>
+  <div class="panel-inner">
+    <div class="copy centered sd" data-scroll="cover">
+      <p class="eyebrow line sd" style="--i:0">How it works</p>
+      <h2 id="steps-title"><span class="line sd" style="--i:1">From tip-off</span> <span class="line sd" style="--i:2">to box score.</span></h2>
+    </div>
+    <ol class="steps">
+      <li class="step sd" style="--n:0">
+        <span class="step-number" aria-hidden="true">1</span>
+        <h3>Add your roster or scan it</h3>
+        <p>Type names and numbers, or point the camera at a printed roster or a jersey number.</p>
+        <span class="connector sd" aria-hidden="true"></span>
+      </li>
+      <li class="step sd" style="--n:1">
+        <span class="step-number" aria-hidden="true">2</span>
+        <h3>Tap the court and the play</h3>
+        <p>Tap the player, tap where it happened, then pick what happened. Quick Mode cuts a play to 2 to 4 taps.</p>
+        <span class="connector sd" aria-hidden="true"></span>
+      </li>
+      <li class="step sd" style="--n:2">
+        <span class="step-number" aria-hidden="true">3</span>
+        <h3>Share the box score and scorebook</h3>
+        <p>Send a scorebook PDF, box score PDFs, spreadsheets or a recap card, straight from the game.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="panel court-panel" data-scroll="cover" aria-labelledby="court-title">
   <div class="panel-inner court-layout">
     <div class="copy sd" data-scroll="cover">
       <p class="eyebrow line sd" style="--i:0">Shot charts</p>
@@ -129,6 +229,46 @@
   <figure class="sd reveal screenshot" data-scroll="cover">
     <img class="sd parallax" src="images/shot-chart.png" width="1200" height="552" loading="lazy" decoding="async" alt="The Court Charts screen in Rimbook, with makes and misses for the Herons and filters for team, player, game and quarter.">
   </figure>
+</section>
+
+<section class="panel try-panel" data-scroll="cover" aria-labelledby="try-title" hidden>
+  <div class="bg sd" aria-hidden="true"></div>
+  <div class="panel-inner split">
+    <div class="copy sd" data-scroll="cover">
+      <p class="eyebrow line sd" style="--i:0">Try it</p>
+      <h2 id="try-title"><span class="line sd" style="--i:1">Tap the court.</span></h2>
+      <p class="body-in sd">Each tap drops a shot, a make and then a miss. Shots beyond the arc count as threes, the way the app works them out from the court lines.</p>
+      <p class="body-in sd try-hint" id="try-hint" style="--d:1">With a keyboard, the arrow keys aim and Enter or Space shoots.</p>
+    </div>
+    <div class="try enter sd">
+      <div class="try-court" tabindex="0" role="group" aria-label="Practice court" aria-describedby="try-hint">
+        <svg viewBox="-10 -10 520 410" aria-hidden="true">
+          <rect class="court-floor" x="0" y="0" width="500" height="390" rx="6"/>
+          <g class="court-lines">
+            <rect x="190" y="0" width="120" height="190"/>
+            <path d="M190 190 A60 60 0 0 0 310 190"/>
+            <path class="dashed" d="M190 190 A60 60 0 0 1 310 190"/>
+            <path d="M30 0 V100 A225 225 0 0 0 470 100 V0"/>
+            <line x1="225" y1="40" x2="275" y2="40"/>
+            <circle cx="250" cy="52" r="8"/>
+            <path d="M190 390 A60 60 0 0 1 310 390"/>
+          </g>
+          <g class="try-shots"></g>
+          <g class="aim"><circle r="14"/><path d="M-22 0h10M12 0h10M0 -22v10M0 12v10"/></g>
+        </svg>
+      </div>
+      <div class="try-bar">
+        <dl class="try-readout">
+          <div><dt>FG</dt><dd class="try-fg">0/0</dd></div>
+          <div><dt>FG%</dt><dd class="try-pct">–</dd></div>
+          <div><dt>3PT</dt><dd class="try-three">0/0</dd></div>
+          <div><dt>PTS</dt><dd class="try-pts">0</dd></div>
+        </dl>
+        <button type="button" class="try-reset">Reset</button>
+      </div>
+      <p class="visually-hidden try-live" aria-live="polite"></p>
+    </div>
+  </div>
 </section>
 
 <section class="panel box-panel" data-scroll="cover" aria-labelledby="box-title">
@@ -334,43 +474,145 @@
       <p class="eyebrow line sd" style="--i:0">Made for game day</p>
       <h2 id="features-title"><span class="line sd" style="--i:1">Everything a</span> <span class="line sd" style="--i:2">scorer's table needs.</span></h2>
     </div>
-    <ul class="features">
-      <li class="feature sd" data-scroll="cover">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12c7-7 17-7 24 0M8 16c4.5-4.5 11.5-4.5 16 0M12 20c2.2-2.2 5.8-2.2 8 0"/><circle cx="16" cy="24" r="1.6"/><path d="M5 5l22 22"/></svg>
-        <h3>Works offline</h3>
-        <p>In the gym, on the bus, in a basement with no signal. No account and no internet needed.</p>
+    <ul class="bento">
+      <li class="tile tile-big sd" data-scroll="cover" data-loop>
+        <div class="card">
+          <svg class="art" viewBox="0 0 200 150" aria-hidden="true">
+            <rect class="art-floor" x="10" y="8" width="180" height="134" rx="6"/>
+            <g class="art-lines"><rect x="78" y="8" width="44" height="64"/><path d="M78 72a22 22 0 0 0 44 0"/><path d="M22 8v34a78 78 0 0 0 156 0V8"/><circle cx="100" cy="24" r="3.5"/></g>
+            <g class="art-made"><circle class="loop blink" style="--d:0s" cx="100" cy="52" r="5"/><circle class="loop blink" style="--d:.9s" cx="140" cy="60" r="5"/><circle class="loop blink" style="--d:1.8s" cx="36" cy="26" r="5"/><circle class="loop blink" style="--d:2.7s" cx="112" cy="110" r="5"/><circle class="loop blink" style="--d:3.6s" cx="64" cy="64" r="5"/></g>
+            <g class="art-miss"><path class="loop blink" style="--d:.45s" d="M161 21l9 9m0-9l-9 9"/><path class="loop blink" style="--d:1.35s" d="M55 93l9 9m0-9l-9 9"/><path class="loop blink" style="--d:2.25s" d="M150 100l9 9m0-9l-9 9"/><path class="loop blink" style="--d:3.15s" d="M90 76l9 9m0-9l-9 9"/></g>
+          </svg>
+          <h3>Shot charts</h3>
+          <p>Makes and misses at the spot they were taken, plus turnovers, steals and fouls, for the team or any player.</p>
+        </div>
       </li>
-      <li class="feature sd" data-scroll="cover" style="--offset:.03">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="4" width="20" height="24" rx="3"/><path d="M11 11h10M11 16h10M11 21h6"/></svg>
-        <h3>Rule presets</h3>
-        <p>FIBA, NFHS, NCAA and NBA-style presets set periods, fouls, bonus, timeouts and the court lines. Or set your own.</p>
+      <li class="tile tile-wide sd" data-scroll="cover" data-loop style="--offset:.03">
+        <div class="card">
+          <svg class="art" viewBox="0 0 200 90" aria-hidden="true">
+            <g class="loop sheet"><rect class="art-paper" x="78" y="10" width="44" height="54" rx="3"/><path class="art-ink" d="M86 22h28M86 30h28M86 38h20M86 46h24"/></g>
+            <rect class="art-doc" x="66" y="40" width="68" height="44" rx="6"/>
+            <text class="art-label" x="100" y="68" text-anchor="middle">PDF</text>
+          </svg>
+          <h3>Scorebook PDF</h3>
+          <p>A printable scorebook with the running score, fouls by period and timeouts, ready to sign.</p>
+        </div>
       </li>
-      <li class="feature sd" data-scroll="cover" style="--offset:.06">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h11l5 5v19H8z"/><path d="M19 4v5h5M12 15h8M12 19h8M12 23h5"/></svg>
-        <h3>Scorebook PDF</h3>
-        <p>A printable scorebook with the running score, fouls by period and timeouts, ready to sign.</p>
+      <li class="tile sd" data-scroll="cover" data-loop>
+        <div class="card">
+          <svg class="art" viewBox="0 0 120 90" aria-hidden="true">
+            <g class="art-grid"><rect x="14" y="12" width="92" height="66" rx="4"/><path d="M14 28.5h92M14 45h92M14 61.5h92M37 12v66M60 12v66M83 12v66"/></g>
+            <g class="art-cells"><rect class="loop cell" style="--d:0s" x="17" y="64.5" width="17" height="10.5" rx="2"/><rect class="loop cell" style="--d:.25s" x="40" y="64.5" width="17" height="10.5" rx="2"/><rect class="loop cell" style="--d:.5s" x="63" y="64.5" width="17" height="10.5" rx="2"/><rect class="loop cell" style="--d:.75s" x="86" y="64.5" width="17" height="10.5" rx="2"/></g>
+          </svg>
+          <h3>CSV export</h3>
+          <p>Box scores, play-by-play and season totals as spreadsheets.</p>
+        </div>
       </li>
-      <li class="feature sd" data-scroll="cover">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M4 12h24M4 19h24M12 6v20M20 6v20"/></svg>
-        <h3>CSV export</h3>
-        <p>Box scores, play-by-play and season totals as spreadsheets that open cleanly in Numbers, Excel or Sheets.</p>
+      <li class="tile sd" data-scroll="cover" data-loop style="--offset:.03">
+        <div class="card">
+          <svg class="art" viewBox="0 0 120 90" aria-hidden="true">
+            <g class="loop spin"><path class="art-stroke" d="M38 45a22 22 0 1 0 7-16"/><path class="art-stroke" d="M43 19v11h11"/></g>
+            <path class="loop tick art-accent" d="M52 46l6 6 11-13"/>
+          </svg>
+          <h3>Backups</h3>
+          <p>An automatic backup after every game, in the Files app.</p>
+        </div>
       </li>
-      <li class="feature sd" data-scroll="cover" style="--offset:.03">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 17a10 10 0 1 0 3-7.2"/><path d="M5 5v6h6"/><path d="M16 11v6l4 3"/></svg>
-        <h3>Backups</h3>
-        <p>An automatic backup after every game, visible in the Files app. Restore everything on a new device.</p>
+      <li class="tile sd" data-scroll="cover" data-loop>
+        <div class="card">
+          <svg class="art" viewBox="0 0 120 90" aria-hidden="true">
+            <path class="art-stroke" d="M22 22v-8h10M88 14h10v8M98 68v8H88M32 76H22v-8"/>
+            <path class="art-ink" d="M34 28h44M34 38h52M34 48h36M34 58h48"/>
+            <rect class="loop scan art-accent-fill" x="24" y="20" width="72" height="3" rx="1.5"/>
+          </svg>
+          <h3>Roster scanning</h3>
+          <p>Point the camera at a printed roster or a jersey number.</p>
+        </div>
       </li>
-      <li class="feature sd" data-scroll="cover" style="--offset:.06">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10V6a2 2 0 0 1 2-2h4M22 4h4a2 2 0 0 1 2 2v4M28 22v4a2 2 0 0 1-2 2h-4M10 28H6a2 2 0 0 1-2-2v-4"/><path d="M10 12h12M10 16h12M10 20h8"/></svg>
-        <h3>Roster scanning</h3>
-        <p>Point the camera at a printed roster or a jersey number instead of typing every name.</p>
+      <li class="tile sd" data-scroll="cover" data-loop style="--offset:.03">
+        <div class="card">
+          <svg class="art" viewBox="0 0 120 90" aria-hidden="true">
+            <rect class="loop theme-light" x="30" y="16" width="60" height="58" rx="10"/>
+            <rect class="loop theme-dark" x="30" y="16" width="60" height="58" rx="10"/>
+            <g class="loop sun"><circle class="art-accent" cx="60" cy="45" r="9"/><path class="art-accent" d="M60 28v5M60 57v5M43 45h5M72 45h5M48 33l3.5 3.5M68.5 53.5L72 57M48 57l3.5-3.5M68.5 36.5L72 33"/></g>
+            <path class="loop moon art-moon" d="M66 34a13 13 0 1 0 0 22a11 11 0 0 1 0-22z"/>
+          </svg>
+          <h3>Dark mode</h3>
+          <p>Every screen works in light and dark, following your device.</p>
+        </div>
       </li>
-      <li class="feature sd feature-wide" data-scroll="cover">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="17" height="21" rx="2.5"/><rect x="22" y="13" width="8" height="15" rx="2"/><path d="M10 24.5h3M25 25h2"/></svg>
-        <h3>iPhone and iPad</h3>
-        <p>Big buttons courtside on iPad, everything in one hand on iPhone.</p>
+      <li class="tile tile-wide sd" data-scroll="cover" data-loop>
+        <div class="card">
+          <svg class="art" viewBox="0 0 200 90" aria-hidden="true">
+            <rect class="art-stroke" x="58" y="14" width="40" height="62" rx="6"/>
+            <rect class="art-stroke loop turn" x="112" y="26" width="26" height="44" rx="5"/>
+            <path class="art-ink" d="M72 70h12M121 64h8"/>
+          </svg>
+          <h3>iPhone and iPad</h3>
+          <p>Big buttons courtside on iPad, everything in one hand on iPhone.</p>
+        </div>
+      </li>
+      <li class="tile tile-wide sd" data-scroll="cover" data-loop style="--offset:.03">
+        <div class="card">
+          <div class="preset-art" aria-hidden="true">
+            <svg class="globe" viewBox="0 0 48 48"><circle class="art-stroke" cx="24" cy="24" r="18"/><path class="art-stroke" d="M6 24h36M24 6v36"/><ellipse class="art-stroke loop meridian" cx="24" cy="24" rx="9" ry="18"/></svg>
+            <span class="preset-cycle"><span class="loop preset" style="--d:0s">FIBA</span><span class="loop preset" style="--d:2s">NFHS</span><span class="loop preset" style="--d:4s">NCAA</span><span class="loop preset" style="--d:6s">NBA</span><span class="loop preset" style="--d:8s">Custom</span></span>
+          </div>
+          <h3>Rule presets for every league</h3>
+          <p>FIBA, NFHS, NCAA and NBA-style presets set periods, fouls, bonus, timeouts and the court lines. The suggested preset follows your region, or set your own.</p>
+        </div>
+      </li>
+      <li class="tile tile-wide sd" data-scroll="cover" data-loop>
+        <div class="card">
+          <svg class="art" viewBox="0 0 200 90" aria-hidden="true">
+            <circle class="art-dot" cx="52" cy="30" r="9"/><circle class="art-dot" cx="100" cy="22" r="9"/><circle class="art-dot" cx="148" cy="30" r="9"/><circle class="art-dot" cx="74" cy="64" r="9"/>
+            <circle class="art-dot loop sub-out" cx="126" cy="64" r="9"/>
+            <circle class="art-dot art-accent-fill loop sub-in" cx="126" cy="64" r="9"/>
+          </svg>
+          <h3>Lineups</h3>
+          <p>How every 5-, 3- and 2-man group played, with suggested lineups.</p>
+        </div>
       </li>
     </ul>
+  </div>
+</section>
+
+<section class="panel marquee-panel" aria-labelledby="tracks-title">
+  <div class="marquee-head">
+    <h2 id="tracks-title">What it keeps track of</h2>
+    <button type="button" class="marquee-toggle" aria-pressed="false">Pause</button>
+  </div>
+  <div class="marquee" data-loop>
+    <ul class="marquee-track"><li>Points</li><li>Field goals</li><li>3-pointers</li><li>Free throws</li><li>Rebounds</li><li>Assists</li><li>Steals</li><li>Blocks</li><li>Turnovers</li><li>Fouls</li><li>Technical fouls</li><li>Charges</li><li>Minutes</li><li>+/-</li><li>Shot locations</li><li>Timeouts</li><li>Team fouls</li><li>Bonus</li><li>Possession arrow</li><li>Lineups</li><li>Efficiency</li><li>Pace</li><li>eFG%</li><li>TS%</li></ul>
+    <ul class="marquee-track" aria-hidden="true"><li>Points</li><li>Field goals</li><li>3-pointers</li><li>Free throws</li><li>Rebounds</li><li>Assists</li><li>Steals</li><li>Blocks</li><li>Turnovers</li><li>Fouls</li><li>Technical fouls</li><li>Charges</li><li>Minutes</li><li>+/-</li><li>Shot locations</li><li>Timeouts</li><li>Team fouls</li><li>Bonus</li><li>Possession arrow</li><li>Lineups</li><li>Efficiency</li><li>Pace</li><li>eFG%</li><li>TS%</li></ul>
+  </div>
+</section>
+
+<section class="panel compare-panel" data-scroll="cover" aria-labelledby="compare-title">
+  <div class="panel-inner">
+    <div class="copy centered sd" data-scroll="cover">
+      <p class="eyebrow line sd" style="--i:0">Paper vs Rimbook</p>
+      <h2 id="compare-title"><span class="line sd" style="--i:1">All of the scorebook.</span> <span class="line sd" style="--i:2">None of the math.</span></h2>
+    </div>
+    <div class="compare-wrap">
+      <table class="compare">
+        <caption class="visually-hidden">What a paper scorebook and Rimbook each do</caption>
+        <thead>
+          <tr><td></td><th scope="col">Paper</th><th scope="col">Rimbook</th></tr>
+        </thead>
+        <tbody>
+          <tr style="--start:0.160;--end:0.220"><th scope="row" class="sd">Running score, fouls and timeouts</th><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td></tr>
+          <tr style="--start:0.195;--end:0.255"><th scope="row" class="sd">Totals added up for you</th><td><span class="mark no sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span class="visually-hidden">No</span></span></td><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td></tr>
+          <tr style="--start:0.230;--end:0.290"><th scope="row" class="sd">Box score during the game</th><td><span class="mark no sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span class="visually-hidden">No</span></span></td><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td></tr>
+          <tr style="--start:0.265;--end:0.325"><th scope="row" class="sd">Minutes and plus/minus</th><td><span class="mark no sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span class="visually-hidden">No</span></span></td><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td></tr>
+          <tr style="--start:0.300;--end:0.360"><th scope="row" class="sd">Shot charts</th><td><span class="mark no sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span class="visually-hidden">No</span></span></td><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td></tr>
+          <tr style="--start:0.335;--end:0.395"><th scope="row" class="sd">Fix a mistake without crossing out</th><td><span class="mark no sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span class="visually-hidden">No</span></span></td><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td></tr>
+          <tr style="--start:0.370;--end:0.430"><th scope="row" class="sd">Spreadsheets for season stats</th><td><span class="mark no sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg><span class="visually-hidden">No</span></span></td><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td></tr>
+          <tr style="--start:0.405;--end:0.465"><th scope="row" class="sd">A printed scorebook to sign</th><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td></tr>
+          <tr style="--start:0.440;--end:0.500"><th scope="row" class="sd">Works without internet or an account</th><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td><td><span class="mark yes sd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="visually-hidden">Yes</span></span></td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
@@ -388,29 +630,71 @@
   <div class="panel-inner faq enter sd">
     <h2 id="support-title">Support</h2>
     <p class="contact">Need help or have an idea? Email <a class="mail-button" href="mailto:rimbookapp@outlook.com">rimbookapp@outlook.com</a></p>
+    <div class="accordion">
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-1-q" aria-expanded="true" aria-controls="qa-1"><span>Is it free?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-1" role="region" aria-labelledby="qa-1-q"><p>The price will be shown on the App Store when Rimbook launches. There are no ads, no accounts and no in-app purchases.</p></div>
+      </div>
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-2-q" aria-expanded="true" aria-controls="qa-2"><span>Does it work on iPad?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-2" role="region" aria-labelledby="qa-2-q"><p>Yes. Rimbook is built for iPhone and iPad and needs iOS 17.6 or later. On iPad the live game has larger buttons and big Sub buttons for courtside use.</p></div>
+      </div>
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-3-q" aria-expanded="true" aria-controls="qa-3"><span>Can I track just my own team?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-3" role="region" aria-labelledby="qa-3-q"><p>Yes. The opponent is optional: pick one of your teams, type the opponent's name, or leave it empty. Your team gets the full stats, and the opponent's card has +1, +2 and +3 buttons for its score. Its fouls and timeouts still count.</p></div>
+      </div>
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-4-q" aria-expanded="true" aria-controls="qa-4"><span>Which rules does it support?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-4" role="region" aria-labelledby="qa-4-q"><p>NFHS (US high school), NCAA Men, NCAA Women, NBA and FIBA, plus Custom rules where you set period length, number of periods, fouls to foul out, bonus, team foul resets and timeouts. Each preset uses its own court lines, so 2- and 3-pointers are counted correctly, and distances can be shown in feet or meters.</p></div>
+      </div>
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-5-q" aria-expanded="true" aria-controls="qa-5"><span>Can I print a scorebook?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-5" role="region" aria-labelledby="qa-5-q"><p>Yes. Every game can be exported as a scorebook PDF on US Letter pages, with the running score, fouls by period and timeouts. Print it from the share sheet or save it like any other PDF.</p></div>
+      </div>
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-6-q" aria-expanded="true" aria-controls="qa-6"><span>Where is my data stored?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-6" role="region" aria-labelledby="qa-6-q"><p>Only on your iPhone or iPad. Teams, players, photos, games and settings never leave your device unless you export or share a file yourself. There are no accounts and nothing is sent to us.</p></div>
+      </div>
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-7-q" aria-expanded="true" aria-controls="qa-7"><span>Is my players&#x27; info shared with anyone?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-7" role="region" aria-labelledby="qa-7-q"><p>No. Names, numbers and photos stay on your device and are never sent to us or anyone else. They only leave it in files you export or share yourself, and shared recap cards show names and numbers only, never photos.</p></div>
+      </div>
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-8-q" aria-expanded="true" aria-controls="qa-8"><span>Does it need the internet?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-8" role="region" aria-labelledby="qa-8-q"><p>No. Rimbook works fully offline, in the gym or on the bus. The only links are the support page, the privacy policy and the contact email.</p></div>
+      </div>
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-9-q" aria-expanded="true" aria-controls="qa-9"><span>How do backups work?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-9" role="region" aria-labelledby="qa-9-q"><p>After every finished game, Rimbook saves an automatic backup on your device. The last 10 are kept, and you can find them in the Files app under On My iPhone (or On My iPad) › Rimbook › Backups. You can also make a backup any time in Settings › Export &amp; Backup and save it wherever you like, such as iCloud Drive or AirDrop to another device.</p><p>To restore, open a backup in Settings › Export &amp; Backup. Replace Everything swaps your data for the backup (a copy of your current data is saved first). Merge only adds the teams, players and games you don't already have.</p></div>
+      </div>
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-10-q" aria-expanded="true" aria-controls="qa-10"><span>How do I move my stats to a new phone?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-10" role="region" aria-labelledby="qa-10-q"><p>On the old device, make a backup in Settings › Export &amp; Backup and save it to iCloud Drive or AirDrop it to the new device. Then install Rimbook on the new device, open the backup in Settings › Export &amp; Backup and choose Replace Everything.</p></div>
+      </div>
+      <div class="qa">
+        <h3><button type="button" class="qa-q" id="qa-11-q" aria-expanded="true" aria-controls="qa-11"><span>How do I delete all my data?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+        <div class="qa-a" id="qa-11" role="region" aria-labelledby="qa-11-q"><p>Go to Settings › Delete All Data. It removes every team, player, photo, game, setting and automatic backup from the device. You can also delete a single player, team or game in the app, or delete the app itself. Files you exported earlier are not affected.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <h3>Where is my data stored?</h3>
-    <p>Only on your iPhone or iPad. Teams, players, photos, games and settings never leave your device unless you export or share a file yourself. There are no accounts and nothing is sent to us.</p>
-
-    <h3>How do backups work?</h3>
-    <p>After every finished game, Rimbook saves an automatic backup on your device. The last 10 are kept, and you can find them in the Files app under On My iPhone (or On My iPad) › Rimbook › Backups. You can also make a backup any time in Settings › Export &amp; Backup and save it wherever you like, such as iCloud Drive or AirDrop to another device.</p>
-    <p>To restore, open a backup in Settings › Export &amp; Backup. Replace Everything swaps your data for the backup (a copy of your current data is saved first). Merge only adds the teams, players and games you don't already have.</p>
-
-    <h3>How do I delete all my data?</h3>
-    <p>Go to Settings › Delete All Data. It removes every team, player, photo, game, setting and automatic backup from the device. You can also delete a single player, team or game in the app, or delete the app itself. Files you exported earlier are not affected.</p>
-
-    <h3>Does it need the internet?</h3>
-    <p>No. Rimbook works fully offline, in the gym or on the bus. The only links are the support page, the privacy policy and the contact email.</p>
-
-    <h3>Which rules does it support?</h3>
-    <p>NFHS (US high school), NCAA Men, NCAA Women, NBA and FIBA, plus Custom rules where you set period length, number of periods, fouls to foul out, bonus, team foul resets and timeouts. Each preset uses its own court lines, so 2- and 3-pointers are counted correctly, and distances can be shown in feet or meters.</p>
+<section class="panel cta-panel" data-scroll="cover" aria-labelledby="cta-title">
+  <div class="bg sd" aria-hidden="true"></div>
+  <div class="panel-inner centered cta enter sd">
+    <picture>
+      <source srcset="images/app-icon-dark.webp" media="(prefers-color-scheme: dark)">
+      <img class="cta-icon" src="images/app-icon-light.webp" width="256" height="256" alt="" loading="lazy" decoding="async">
+    </picture>
+    <h2 id="cta-title">Coming soon to the App Store</h2>
+    <p>Rimbook is getting ready for its first release on iPhone and iPad.</p>
   </div>
 </section>
 
 </main>
 
 <footer class="site-footer">
-  <p><a href="privacy/">Privacy Policy</a> · <a href="mailto:rimbookapp@outlook.com">Contact</a></p>
+  <p><a href="mailto:rimbookapp@outlook.com">rimbookapp@outlook.com</a> · <a href="privacy/">Privacy Policy</a></p>
   <p>Not affiliated with or endorsed by the NFHS, NCAA, NBA or FIBA.</p>
 </footer>
 
