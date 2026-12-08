@@ -1,23 +1,23 @@
 :root {
   color-scheme: light dark;
   --bg: #ffffff;
-  --bg2: #f5f5f7;
+  --bg2: #f2f2f7;
   --card: #ffffff;
-  --text: #1d1d1f;
+  --text: #000000;
   --muted: #6e6e73;
-  --line: #d2d2d7;
-  --accent: #c2410c;
-  --made: #1f9d55;
-  --miss: #e03131;
-  --court: #e8e8ed;
+  --line: #c6c6c8;
+  --accent: #007aff;
+  --link: #0064d1;
+  --made: #279543;
+  --miss: #f5392e;
+  --court: #e5e5ea;
   --court-line: #ffffff;
   --home: #d1343a;
+  --home-text: #d1343a;
   --away: #2d4fa3;
-  --band: #0b0b0c;
   --bar-height: 48px;
   --panel-pad: clamp(4.5rem, 13vw, 9rem);
   --blend: clamp(4rem, 12vw, 8rem);
-  --dark-blend: clamp(8rem, 28svh, 15rem);
   --ease-out: cubic-bezier(.22, 1, .36, 1);
   --ease-in-out: cubic-bezier(.65, 0, .35, 1);
   --ease-glide: cubic-bezier(.45, .05, .25, 1);
@@ -26,16 +26,18 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #000000;
-    --bg2: #111113;
-    --card: #1c1c1e;
-    --text: #f5f5f7;
-    --muted: #a1a1a6;
+    --bg2: #1c1c1e;
+    --card: #2c2c2e;
+    --text: #ffffff;
+    --muted: #98989d;
     --line: #38383a;
-    --accent: #fb923c;
+    --accent: #0a84ff;
+    --link: #0a84ff;
     --made: #34c759;
-    --miss: #ff6b6b;
+    --miss: #ff3b30;
     --court: #2c2c2e;
     --court-line: #8e8e93;
+    --home-text: #da5b5f;
   }
 
   .phone {
@@ -68,7 +70,7 @@ body {
 }
 
 a {
-  color: var(--accent);
+  color: var(--link);
   transition: opacity .3s var(--ease-out), transform .3s var(--ease-out);
 }
 
@@ -399,28 +401,17 @@ img { max-width: 100%; }
   --fade-bottom: var(--blend);
 }
 
-.features-panel { padding-bottom: calc(var(--panel-pad) + var(--dark-blend)); }
-
 .features-panel .bg {
   --tone: var(--bg2);
   --fade-top: var(--blend);
   --overlap: 64px;
 }
 
-.privacy-panel {
-  color: #f5f5f7;
-  color-scheme: dark;
-}
-
 .privacy-panel .bg {
-  --tone: var(--band);
-  --fade-top: var(--dark-blend);
+  --tone: var(--bg2);
+  --fade-top: var(--blend);
   --fade-bottom: var(--blend);
 }
-
-.privacy-panel p { color: #c7c7cc; }
-
-.privacy-panel a { color: #fb923c; }
 
 .copy {
   view-timeline-name: --reveal;
@@ -467,12 +458,12 @@ img { max-width: 100%; }
 
 .eyebrow {
   margin: 0;
-  color: var(--accent);
+  color: var(--link);
   font-weight: 600;
   font-size: 1.05rem;
 }
 
-.copy .eyebrow { color: var(--accent); font-size: 1.05rem; }
+.copy .eyebrow { color: var(--link); font-size: 1.05rem; }
 
 .centered {
   text-align: center;
@@ -738,7 +729,7 @@ img { max-width: 100%; }
 
 .box .num {
   text-align: left;
-  color: var(--home);
+  color: var(--home-text);
   font-weight: 600;
 }
 
@@ -877,8 +868,8 @@ img { max-width: 100%; }
   inset: 0;
   z-index: -1;
   border-radius: inherit;
-  background: var(--accent);
-  opacity: .1;
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+  opacity: .45;
   transition: opacity .3s var(--ease-out);
 }
 
@@ -900,7 +891,7 @@ img { max-width: 100%; }
   .site-footer a:hover { opacity: .7; }
   .link-arrow:hover::after { transform: translateX(4px); }
   .mail-button:hover { transform: translateY(-1px); }
-  .mail-button:hover::before { opacity: .17; }
+  .mail-button:hover::before { opacity: 1; }
 }
 
 .bar a:active,

@@ -1,0 +1,12 @@
+tools/
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+*.swp
+*~
+.env
+.env.*
+*.log
+.vscode/
+.idea/
