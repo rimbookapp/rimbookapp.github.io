@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Rimbook: live basketball stat keeping for coaches. Tap the player, tap the court, done. Everything stays on your device.">
+<meta property="og:title" content="Rimbook: Live stat keeping for coaches">
+<meta property="og:description" content="Shots, rebounds, fouls, subs and minutes in a few taps. No account, no internet, nothing to set up.">
+<meta property="og:image" content="https://rimbookapp.github.io/images/live-game.png">
+<title>Rimbook: Live stat keeping for coaches</title>
+<link rel="preload" as="image" href="images/sequence-01.webp" type="image/webp">
+<link rel="stylesheet" href="home.css">
+<script src="home.js"></script>
+</head>
+<body>
+
+<nav class="bar" aria-label="Site">
+  <a class="bar-name" href="#top">Rimbook</a>
+  <span class="bar-links">
+    <a href="#support">Support</a>
+    <a href="privacy/">Privacy</a>
+  </span>
+</nav>
+
+<main id="top">
+
+<section class="hero" data-scroll="contain" aria-labelledby="hero-title">
+  <div class="hero-sticky">
+    <header class="hero-title">
+      <h1 id="hero-title">Rimbook</h1>
+      <p>Live stat keeping for coaches</p>
+    </header>
+
+    <div class="stage">
+      <div class="stage-inner">
+        <div class="phone sd">
+          <div class="screen">
+            <div class="screen-on sd">
+              <img class="frame" src="images/sequence-01.webp" width="1400" height="644" alt="Rimbook live game: Herons 74, Kestrels 67 in the 4th quarter, with both lineups beside a half court.">
+              <img class="frame sd fade" style="--start:.30;--end:.34" src="images/sequence-02.webp" width="1400" height="644" alt="" decoding="async">
+              <img class="frame sd fade" style="--start:.43;--end:.46" src="images/sequence-03.webp" width="1400" height="644" alt="" decoding="async">
+              <img class="frame sd fade" style="--start:.48;--end:.52" src="images/sequence-04.webp" width="1400" height="644" alt="" decoding="async">
+              <img class="frame sd fade" style="--start:.62;--end:.66" src="images/sequence-05.webp" width="1400" height="644" alt="" decoding="async">
+              <img class="frame sd fade" style="--start:.78;--end:.82" src="images/sequence-06.webp" width="1400" height="644" alt="" decoding="async">
+              <span class="tap sd" style="--x:88.6%;--y:19.6%;--start:.22;--end:.31" aria-hidden="true"></span>
+              <span class="tap sd" style="--x:52.4%;--y:44%;--start:.35;--end:.44" aria-hidden="true"></span>
+              <span class="tap sd" style="--x:13.7%;--y:26.4%;--start:.54;--end:.63" aria-hidden="true"></span>
+              <span class="tap sd" style="--x:16.4%;--y:27.3%;--start:.70;--end:.79" aria-hidden="true"></span>
+            </div>
+          </div>
+          <span class="camera" aria-hidden="true"></span>
+        </div>
+        <ol class="captions" aria-label="Logging one play">
+          <li class="sd caption" style="--start:.2;--end:.33">Tap the player.</li>
+          <li class="sd caption" style="--start:.33;--end:.50">Tap where they shot.</li>
+          <li class="sd caption" style="--start:.50;--end:.65">Pick what happened.</li>
+          <li class="sd caption" style="--start:.65;--end:.80">Who assisted?</li>
+          <li class="sd caption caption-final" style="--start:.80;--end:.86">Logged. Score, box score and play log are already up to date.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel court-panel" data-scroll="cover" aria-labelledby="court-title">
+  <div class="panel-inner split">
+    <div class="copy">
+      <p class="eyebrow">Shot charts</p>
+      <h2 id="court-title">Tap where they shot.</h2>
+      <p>Every shot is logged at the spot it was taken. Rimbook works out two or three from the court lines of your rules, then draws makes and misses for the team or any one player.</p>
+    </div>
+    <figure class="court-figure">
+      <svg class="court" viewBox="-10 -10 520 410" role="img" aria-labelledby="court-svg-title">
+        <title id="court-svg-title">A half court with nine made shots shown as green circles and five missed shots shown as red crosses.</title>
+        <rect class="court-floor" x="0" y="0" width="500" height="390" rx="6"/>
+        <g class="court-lines">
+          <rect x="190" y="0" width="120" height="190"/>
+          <path d="M190 190 A60 60 0 0 0 310 190"/>
+          <path class="dashed" d="M190 190 A60 60 0 0 1 310 190"/>
+          <path d="M30 0 V100 A225 225 0 0 0 470 100 V0"/>
+          <line x1="225" y1="40" x2="275" y2="40"/>
+          <circle cx="250" cy="52" r="8"/>
+          <path d="M190 390 A60 60 0 0 1 310 390"/>
+        </g>
+        <g class="shots">
+          <g class="shot made sd" style="--start:.26;--end:.31"><circle cx="250" cy="110" r="10"/></g>
+          <g class="shot miss sd" style="--start:.29;--end:.34"><path d="M95 60 l20 20 m0 -20 l-20 20"/></g>
+          <g class="shot made sd" style="--start:.32;--end:.37"><circle cx="330" cy="150" r="10"/></g>
+          <g class="shot made sd" style="--start:.35;--end:.40"><circle cx="250" cy="300" r="10"/></g>
+          <g class="shot miss sd" style="--start:.38;--end:.43"><path d="M390 230 l20 20 m0 -20 l-20 20"/></g>
+          <g class="shot made sd" style="--start:.41;--end:.46"><circle cx="160" cy="130" r="10"/></g>
+          <g class="shot made sd" style="--start:.44;--end:.49"><circle cx="455" cy="40" r="10"/></g>
+          <g class="shot miss sd" style="--start:.47;--end:.52"><path d="M150 270 l20 20 m0 -20 l-20 20"/></g>
+          <g class="shot made sd" style="--start:.50;--end:.55"><circle cx="275" cy="200" r="10"/></g>
+          <g class="shot made sd" style="--start:.53;--end:.58"><circle cx="45" cy="45" r="10"/></g>
+          <g class="shot miss sd" style="--start:.56;--end:.61"><path d="M300 85 l20 20 m0 -20 l-20 20"/></g>
+          <g class="shot made sd" style="--start:.59;--end:.64"><circle cx="380" cy="320" r="10"/></g>
+          <g class="shot miss sd" style="--start:.62;--end:.67"><path d="M210 230 l20 20 m0 -20 l-20 20"/></g>
+          <g class="shot made sd" style="--start:.65;--end:.70"><circle cx="120" cy="200" r="10"/></g>
+        </g>
+      </svg>
+      <figcaption><span class="key made-key">Made 9</span><span class="key miss-key">Missed 5</span></figcaption>
+    </figure>
+  </div>
+  <figure class="sd reveal screenshot" style="--start:.40;--end:.58">
+    <img src="images/shot-chart.png" width="1200" height="552" loading="lazy" decoding="async" alt="The Court Charts screen in Rimbook, with makes and misses for the Herons and filters for team, player, game and quarter.">
+  </figure>
+</section>
+
+<section class="panel box-panel" data-scroll="cover" aria-labelledby="box-title">
+  <div class="panel-inner">
+    <div class="copy centered">
+      <p class="eyebrow">Box score</p>
+      <h2 id="box-title">Every stat, as it happens.</h2>
+      <p>Points, shooting, rebounds, fouls, minutes and plus/minus build up play by play. Open the box score any time, mid-game or after.</p>
+    </div>
+
+    <div class="scoreline">
+      <p class="visually-hidden">Final: Herons 74, Kestrels 67.</p>
+      <div class="score-team" aria-hidden="true">
+        <span class="badge home">EH</span>
+        <span class="score-name">Herons</span>
+        <span class="score-number score-home"><span class="roll sd">0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74</span></span>
+      </div>
+      <span class="score-dash" aria-hidden="true">–</span>
+      <div class="score-team away-team" aria-hidden="true">
+        <span class="score-number score-away"><span class="roll sd">0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67</span></span>
+        <span class="score-name">Kestrels</span>
+        <span class="badge away">BK</span>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="box">
+        <caption>Herons box score</caption>
+        <thead>
+          <tr><th scope="col">#</th><th scope="col" class="name">Player</th><th scope="col">PTS</th><th scope="col">FG</th><th scope="col">3PT</th><th scope="col">FT</th></tr>
+        </thead>
+        <tbody>
+          <tr style="--start:.30;--end:.36"><td class="num">0</td><th scope="row" class="name">I.Dunmore</th><td>0</td><td>0-1</td><td>0-0</td><td>0-1</td></tr>
+          <tr style="--start:.33;--end:.39"><td class="num">1</td><th scope="row" class="name">A.Kessling</th><td>20</td><td>8-10</td><td>4-5</td><td>0-0</td></tr>
+          <tr style="--start:.36;--end:.42"><td class="num">3</td><th scope="row" class="name">T.Ashby</th><td>0</td><td>0-1</td><td>0-1</td><td>0-0</td></tr>
+          <tr style="--start:.39;--end:.45"><td class="num">4</td><th scope="row" class="name">M.Varga</th><td>22</td><td>9-11</td><td>4-4</td><td>0-1</td></tr>
+          <tr style="--start:.42;--end:.48"><td class="num">5</td><th scope="row" class="name">J.Pruitt</th><td>14</td><td>6-8</td><td>2-3</td><td>0-0</td></tr>
+          <tr style="--start:.45;--end:.51"><td class="num">11</td><th scope="row" class="name">F.Moravec</th><td>10</td><td>4-5</td><td>0-0</td><td>2-3</td></tr>
+          <tr style="--start:.48;--end:.54"><td class="num">13</td><th scope="row" class="name">C.Wrenn</th><td>8</td><td>4-7</td><td>0-1</td><td>0-1</td></tr>
+        </tbody>
+        <tfoot>
+          <tr style="--start:.52;--end:.58"><td></td><th scope="row" class="name">Totals</th><td>74</td><td>31-43</td><td>10-14</td><td>2-6</td></tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+  <figure class="sd reveal screenshot" style="--start:.45;--end:.62">
+    <img src="images/box-score.png" width="1200" height="552" loading="lazy" decoding="async" alt="The box score screen in Rimbook during the 4th quarter, with minutes, points, shooting, rebounds and assists for every Herons player.">
+  </figure>
+</section>
+
+<section class="panel features-panel" aria-labelledby="features-title">
+  <div class="panel-inner">
+    <div class="copy centered">
+      <p class="eyebrow">Made for game day</p>
+      <h2 id="features-title">Everything a scorer's table needs.</h2>
+    </div>
+    <ul class="features">
+      <li class="feature sd" data-scroll="cover">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12c7-7 17-7 24 0M8 16c4.5-4.5 11.5-4.5 16 0M12 20c2.2-2.2 5.8-2.2 8 0"/><circle cx="16" cy="24" r="1.6"/><path d="M5 5l22 22"/></svg>
+        <h3>Works offline</h3>
+        <p>In the gym, on the bus, in a basement with no signal. No account and no internet needed.</p>
+      </li>
+      <li class="feature sd" data-scroll="cover" style="--offset:.03">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="4" width="20" height="24" rx="3"/><path d="M11 11h10M11 16h10M11 21h6"/></svg>
+        <h3>Rule presets</h3>
+        <p>FIBA, NFHS, NCAA and NBA-style presets set periods, fouls, bonus, timeouts and the court lines. Or set your own.</p>
+      </li>
+      <li class="feature sd" data-scroll="cover" style="--offset:.06">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h11l5 5v19H8z"/><path d="M19 4v5h5M12 15h8M12 19h8M12 23h5"/></svg>
+        <h3>Scorebook PDF</h3>
+        <p>A printable scorebook with the running score, fouls by period and timeouts, ready to sign.</p>
+      </li>
+      <li class="feature sd" data-scroll="cover">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M4 12h24M4 19h24M12 6v20M20 6v20"/></svg>
+        <h3>CSV export</h3>
+        <p>Box scores, play-by-play and season totals as spreadsheets that open cleanly in Numbers, Excel or Sheets.</p>
+      </li>
+      <li class="feature sd" data-scroll="cover" style="--offset:.03">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 17a10 10 0 1 0 3-7.2"/><path d="M5 5v6h6"/><path d="M16 11v6l4 3"/></svg>
+        <h3>Backups</h3>
+        <p>An automatic backup after every game, visible in the Files app. Restore everything on a new device.</p>
+      </li>
+      <li class="feature sd" data-scroll="cover" style="--offset:.06">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10V6a2 2 0 0 1 2-2h4M22 4h4a2 2 0 0 1 2 2v4M28 22v4a2 2 0 0 1-2 2h-4M10 28H6a2 2 0 0 1-2-2v-4"/><path d="M10 12h12M10 16h12M10 20h8"/></svg>
+        <h3>Roster scanning</h3>
+        <p>Point the camera at a printed roster or a jersey number instead of typing every name.</p>
+      </li>
+      <li class="feature sd feature-wide" data-scroll="cover">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="17" height="21" rx="2.5"/><rect x="22" y="13" width="8" height="15" rx="2"/><path d="M10 24.5h3M25 25h2"/></svg>
+        <h3>iPhone and iPad</h3>
+        <p>Big buttons courtside on iPad, everything in one hand on iPhone.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="panel privacy-panel" data-scroll="cover" aria-labelledby="privacy-title">
+  <div class="panel-inner copy centered">
+    <svg class="lock sd" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="21" width="28" height="21" rx="4"/><path d="M16 21v-6a8 8 0 0 1 16 0v6"/><circle cx="24" cy="31" r="2.5"/></svg>
+    <h2 id="privacy-title" class="sd rise">Your stats never leave your device.</h2>
+    <p class="sd rise" style="--start:.30;--end:.42">No accounts, no ads, no tracking, no servers. Teams, players, photos and games stay on your iPhone or iPad until you export a file yourself.</p>
+    <p class="sd rise" style="--start:.34;--end:.46"><a class="link-arrow" href="privacy/">Read the privacy policy</a></p>
+  </div>
+</section>
+
+<section class="panel support-panel" id="support" aria-labelledby="support-title">
+  <div class="panel-inner faq">
+    <h2 id="support-title">Support</h2>
+    <p class="contact">Need help or have an idea? Email <a href="mailto:rimbookapp@outlook.com">rimbookapp@outlook.com</a></p>
+
+    <h3>Where is my data stored?</h3>
+    <p>Only on your iPhone or iPad. Teams, players, photos, games and settings never leave your device unless you export or share a file yourself. There are no accounts and nothing is sent to us.</p>
+
+    <h3>How do backups work?</h3>
+    <p>After every finished game, Rimbook saves an automatic backup on your device. The last 10 are kept, and you can find them in the Files app under On My iPhone (or On My iPad) › Rimbook › Backups. You can also make a backup any time in Settings › Export &amp; Backup and save it wherever you like, such as iCloud Drive or AirDrop to another device.</p>
+    <p>To restore, open a backup in Settings › Export &amp; Backup. Replace Everything swaps your data for the backup (a copy of your current data is saved first). Merge only adds the teams, players and games you don't already have.</p>
+
+    <h3>How do I delete all my data?</h3>
+    <p>Go to Settings › Delete All Data. It removes every team, player, photo, game, setting and automatic backup from the device. You can also delete a single player, team or game in the app, or delete the app itself. Files you exported earlier are not affected.</p>
+
+    <h3>Does it need the internet?</h3>
+    <p>No. Rimbook works fully offline, in the gym or on the bus. The only links are the support page, the privacy policy and the contact email.</p>
+
+    <h3>Which rules does it support?</h3>
+    <p>NFHS (US high school), NCAA Men, NCAA Women, NBA and FIBA, plus Custom rules where you set period length, number of periods, fouls to foul out, bonus, team foul resets and timeouts. Each preset uses its own court lines, so 2- and 3-pointers are counted correctly, and distances can be shown in feet or meters.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <p><a href="privacy/">Privacy Policy</a> · <a href="mailto:rimbookapp@outlook.com">Contact</a></p>
+  <p>Not affiliated with or endorsed by the NFHS, NCAA, NBA or FIBA.</p>
+</footer>
+
+</body>
+</html>
