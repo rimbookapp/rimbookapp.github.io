@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#161617">
 <meta name="description" content="Rimbook: live basketball stat keeping for coaches. Tap the player, tap the court, done. Everything stays on your device.">
 <meta property="og:title" content="Rimbook: Live stat keeping for coaches">
 <meta property="og:description" content="Shots, rebounds, fouls, subs and minutes in a few taps. No account, no internet, nothing to set up.">
@@ -15,17 +14,32 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="nav.css">
 <link rel="stylesheet" href="home.css">
 <script src="home.js"></script>
+<script src="nav.js" defer></script>
 </head>
 <body>
 
 <nav class="bar" aria-label="Site">
-  <a class="bar-name" href="#top">Rimbook</a>
-  <span class="bar-links">
-    <a href="#support">Support</a>
-    <a href="#privacy">Privacy</a>
-  </span>
+  <div class="bar-inner">
+    <a class="bar-brand" href="#top">
+      <picture>
+        <source srcset="images/app-icon-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="bar-icon" src="images/app-icon-light.webp" width="24" height="24" alt="">
+      </picture>
+      <span>Rimbook</span>
+    </a>
+    <button type="button" class="bar-menu" aria-expanded="false" aria-controls="bar-links" aria-label="Menu"><span class="bar-menu-lines" aria-hidden="true"></span></button>
+    <ul class="bar-links" id="bar-links">
+      <li style="--i:0"><a href="#features">Features</a></li>
+      <li style="--i:1"><a href="#how-it-works">How It Works</a></li>
+      <li style="--i:2"><a href="#try">Try It</a></li>
+      <li style="--i:3"><a href="#faq">FAQ</a></li>
+      <li style="--i:4"><a href="#support">Support</a></li>
+    </ul>
+  </div>
+  <div class="bar-scrim" aria-hidden="true"></div>
 </nav>
 <div class="progress sd" data-scroll="page" aria-hidden="true"></div>
 
@@ -153,7 +167,7 @@
   </ul>
 </section>
 
-<section class="panel steps-panel" data-scroll="cover" aria-labelledby="steps-title">
+<section class="panel steps-panel" id="how-it-works" data-scroll="cover" aria-labelledby="steps-title">
   <div class="bg sd" aria-hidden="true"></div>
   <div class="panel-inner">
     <div class="copy centered sd" data-scroll="cover">
@@ -231,7 +245,7 @@
   </figure>
 </section>
 
-<section class="panel try-panel" data-scroll="cover" aria-labelledby="try-title" hidden>
+<section class="panel try-panel" id="try" data-scroll="cover" aria-labelledby="try-title" hidden>
   <div class="bg sd" aria-hidden="true"></div>
   <div class="panel-inner split">
     <div class="copy sd" data-scroll="cover">
@@ -467,7 +481,7 @@
   </figure>
 </section>
 
-<section class="panel features-panel" data-scroll="cover" aria-labelledby="features-title">
+<section class="panel features-panel" id="features" data-scroll="cover" aria-labelledby="features-title">
   <div class="bg sd" aria-hidden="true"></div>
   <div class="panel-inner">
     <div class="copy centered sd" data-scroll="cover">
@@ -630,7 +644,7 @@
   <div class="panel-inner faq enter sd">
     <h2 id="support-title">Support</h2>
     <p class="contact">Need help or have an idea? Email <a class="mail-button" href="mailto:rimbookapp@outlook.com">rimbookapp@outlook.com</a></p>
-    <div class="accordion">
+    <div class="accordion" id="faq">
       <div class="qa">
         <h3><button type="button" class="qa-q" id="qa-1-q" aria-expanded="true" aria-controls="qa-1"><span>Is it free?</span><svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
         <div class="qa-a" id="qa-1" role="region" aria-labelledby="qa-1-q"><p>Yes. Rimbook is free, with no ads, no accounts and no in-app purchases.</p></div>

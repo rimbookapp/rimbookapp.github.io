@@ -52,7 +52,6 @@
 
 html {
   -webkit-text-size-adjust: 100%;
-  scroll-padding-top: calc(var(--bar-height) + env(safe-area-inset-top));
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -96,34 +95,15 @@ img { max-width: 100%; }
 .bar {
   position: fixed;
   inset: 0 0 auto 0;
-  z-index: 10;
-  height: calc(var(--bar-height) + env(safe-area-inset-top));
-  padding: env(safe-area-inset-top) max(20px, env(safe-area-inset-right)) 0 max(20px, env(safe-area-inset-left));
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background: color-mix(in srgb, var(--bg) 78%, transparent);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  backdrop-filter: saturate(180%) blur(20px);
-  border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent);
-  font-size: .95rem;
 }
 
-.bar a {
-  display: inline-block;
-  text-decoration: none;
-}
+#how-it-works,
+#try,
+#features,
+#privacy,
+#support { scroll-margin-top: calc(var(--bar-height) + env(safe-area-inset-top) - var(--panel-pad) + 1.5rem); }
 
-.bar-name {
-  color: var(--text);
-  font-weight: 700;
-  font-size: 1.15rem;
-  letter-spacing: -.01em;
-}
-
-.bar-links { display: flex; gap: 1.25rem; }
-
-.bar-links a { color: var(--text); opacity: .72; }
+#faq { scroll-margin-top: calc(var(--bar-height) + env(safe-area-inset-top) + 2.5rem); }
 
 .progress {
   --start: 0;
@@ -838,15 +818,12 @@ img { max-width: 100%; }
 .site-footer a { display: inline-block; }
 
 @media (hover: hover) {
-  .bar-links a:hover { opacity: 1; }
-  .bar-name:hover,
   .site-footer a:hover { opacity: .7; }
   .link-arrow:hover::after { transform: translateX(4px); }
   .mail-button:hover { transform: translateY(-1px); }
   .mail-button:hover::before { opacity: 1; }
 }
 
-.bar a:active,
 .site-footer a:active,
 .link-arrow:active,
 .mail-button:active {
@@ -1854,7 +1831,6 @@ img { max-width: 100%; }
   .link-arrow::after,
   .mail-button::before { transition: none; }
 
-  .bar a:active,
   .site-footer a:active,
   .link-arrow:active,
   .mail-button:active,

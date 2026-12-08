@@ -5,11 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>Rimbook Privacy Policy</title>
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#161617">
+<link rel="stylesheet" href="../nav.css">
 <link rel="stylesheet" href="../style.css">
+<script src="../nav.js" defer></script>
 </head>
 <body>
+<nav class="bar" aria-label="Site">
+  <div class="bar-inner">
+    <a class="bar-brand" href="../">
+      <picture>
+        <source srcset="../images/app-icon-dark.webp" media="(prefers-color-scheme: dark)">
+        <img class="bar-icon" src="../images/app-icon-light.webp" width="24" height="24" alt="">
+      </picture>
+      <span>Rimbook</span>
+    </a>
+    <button type="button" class="bar-menu" aria-expanded="false" aria-controls="bar-links" aria-label="Menu"><span class="bar-menu-lines" aria-hidden="true"></span></button>
+    <ul class="bar-links" id="bar-links">
+      <li style="--i:0"><a href="../#features">Features</a></li>
+      <li style="--i:1"><a href="../#how-it-works">How It Works</a></li>
+      <li style="--i:2"><a href="../#try">Try It</a></li>
+      <li style="--i:3"><a href="../#faq">FAQ</a></li>
+      <li style="--i:4"><a href="../#support">Support</a></li>
+    </ul>
+  </div>
+  <div class="bar-scrim" aria-hidden="true"></div>
+</nav>
 <main>
 <header>
 <h1>Rimbook Privacy Policy</h1>
